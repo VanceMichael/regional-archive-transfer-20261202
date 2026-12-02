@@ -1,0 +1,5 @@
+{"grant":"PUB-1","object":"urn:archive:press-a","logical":"read/issue.txt","versions":["v1","v2","v3"],"scope":"public","from":"2026-09-15T10:00:00Z","until":null,"retainIssued":true}
+{"grant":"PUB-2","object":"urn:archive:press-a","logical":"detail/article-photo.txt","versions":["v1"],"scope":"public","from":"2026-09-15T10:00:00Z","until":"2026-12-01T10:00:00Z","retainIssued":true}
+{"grant":"RES-12","object":"urn:archive:press-a","logical":"restricted/interview.txt","versions":["v1","v2"],"scope":"research","project":"RP-9","from":"2026-09-15T10:00:00Z","until":"2026-11-29T10:00:00Z","retainIssued":false}
+{"grant":"RES-14","object":"urn:archive:press-a","logical":"detail/reissued-photo.txt","versions":["v2","v3"],"scope":"reading-room","from":"2026-10-11T10:00:00Z","until":null,"retainIssued":true}
+{"grant":"PUB-3","object":"urn:archive:press-b","logical":"read/issue.txt","versions":["v1"],"scope":"public","from":"2026-12-01T08:00:00Z","until":null,"retainIssued":true}

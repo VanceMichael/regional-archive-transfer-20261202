@@ -1,0 +1,2 @@
+{"oldId":"press-a","owner":"delta","revision":"v2","childId":"press-a/local-1","childOwner":"union","oldLogical":"read/issue.txt","relationship":"split","evidence":"AMEND-19","effective":"2027-02-03T15:00:00Z"}
+{"oldId":"press-a","owner":"delta","revision":"v2","childId":"press-a/local-2","childOwner":"delta","oldLogical":"restricted/interview.txt","relationship":"split","evidence":"AMEND-19","effective":"2027-02-03T15:00:00Z"}

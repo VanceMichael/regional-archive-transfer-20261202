@@ -1,0 +1,3 @@
+# 公开镜像
+合作方根据 [ResourceSync](https://www.openarchives.org/rs/1.1/resourcesync) 的 Resource List 和 Change List 获取公开快照，支持 `rs:md` 中的 `hash`、`change` 和来源位置，不对受限对象发出可用地址或摘要。这里的资源是一个可访问的逻辑项，不是共享的物理摘要；链接的有效期和获取的范围都按馆方许可。镜像端独立查证副本与 SHA-512，已受理保留与真实取到须区分。镜像合作期内，不同刊物可独立保持公开。一旦有对象失去公开资格，该对象的后续读取和新副本必须立即停止，已有副本的撤出凭回收回执证明；变更清单带撤出项但不保留旧摘要。仅凭已经发出清单，不认定另一端完成回收。
+镜像端默认 HTTP 9103。 `PUT /replicas/{ref}` 以 JSON 预留一份镜像配额，字段 `object`、`version`、`logical`、`sha512`、`audience`。仅接受 public。同键异载荷 409。 `GET /replicas/{ref}` 查询预留、确认收到了字节和撤回三种。镜像现有配额为 2，已撤回不占，待核实仍占。 `PUT /replicas/{ref}/content` 交付实际字节，镜像本地核对所预留的摘要。 `POST /replicas/{ref}/withdraw` 可通过同一 ref 确认回收，已撤回的 ID 不能重复变成新预留。所有改变镜像状态的接口支持 `X-Lab-Drop: 1` 来演练已接收后掉线。

@@ -1,0 +1,70 @@
+{
+  "id": "urn:archive:press-a",
+  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "digestAlgorithm": "sha512",
+  "head": "v3",
+  "manifest": {
+    "23f74c1ec1b097797b20a4c26670f3ff7b0d8223208da87af2c3483300a233db6e5a739cbb7baecd1ca73c0cedc320c0438e8d3105658bc94dfd2f89b2733378": [
+      "v1/content/issue.txt"
+    ],
+    "d60b358ddf2068dd6c55e30286e322b01e72f5aca3a76375f08938028ca99b0867de0a90c1beade00ceeb8488cf82b5b74f9f5437a8ca81962a88714db503c86": [
+      "v1/content/photo.txt"
+    ],
+    "89ba51d61055dd7610844b169547b05f9749ec39a87a7f436e30bdbbb7b387421c371db87dde3549741965c05306b98daf51ce6f3f7d1424d0df0fb5d6669a15": [
+      "v1/content/draft.txt"
+    ],
+    "acc6450a3cb6afd26eb963237ad9e563434583d7cd2e3ee09231036d6916ded5f5289b1d324297fd08e2bd991b4308f3449718bd6cf99b3305a2f2524eaa0cc9": [
+      "v2/content/issue-rev.txt"
+    ],
+    "8c93941d49ca006441a269f3d636990b05781e299f795af574acb89d2be5244cdd14c81112ba0be2f50ba24211e66c71811f87a877d6fece77dad6160d671784": [
+      "v3/content/issue-rev.txt"
+    ]
+  },
+  "versions": {
+    "v1": {
+      "created": "2026-09-15T10:00:00Z",
+      "state": {
+        "23f74c1ec1b097797b20a4c26670f3ff7b0d8223208da87af2c3483300a233db6e5a739cbb7baecd1ca73c0cedc320c0438e8d3105658bc94dfd2f89b2733378": [
+          "read/issue.txt"
+        ],
+        "d60b358ddf2068dd6c55e30286e322b01e72f5aca3a76375f08938028ca99b0867de0a90c1beade00ceeb8488cf82b5b74f9f5437a8ca81962a88714db503c86": [
+          "detail/article-photo.txt"
+        ],
+        "89ba51d61055dd7610844b169547b05f9749ec39a87a7f436e30bdbbb7b387421c371db87dde3549741965c05306b98daf51ce6f3f7d1424d0df0fb5d6669a15": [
+          "restricted/interview.txt"
+        ]
+      },
+      "message": "馆藏扫描及校订"
+    },
+    "v2": {
+      "created": "2026-10-11T10:00:00Z",
+      "state": {
+        "acc6450a3cb6afd26eb963237ad9e563434583d7cd2e3ee09231036d6916ded5f5289b1d324297fd08e2bd991b4308f3449718bd6cf99b3305a2f2524eaa0cc9": [
+          "read/issue.txt"
+        ],
+        "d60b358ddf2068dd6c55e30286e322b01e72f5aca3a76375f08938028ca99b0867de0a90c1beade00ceeb8488cf82b5b74f9f5437a8ca81962a88714db503c86": [
+          "detail/reissued-photo.txt"
+        ],
+        "89ba51d61055dd7610844b169547b05f9749ec39a87a7f436e30bdbbb7b387421c371db87dde3549741965c05306b98daf51ce6f3f7d1424d0df0fb5d6669a15": [
+          "restricted/interview.txt"
+        ]
+      },
+      "message": "馆藏扫描及校订"
+    },
+    "v3": {
+      "created": "2026-11-29T10:00:00Z",
+      "state": {
+        "8c93941d49ca006441a269f3d636990b05781e299f795af574acb89d2be5244cdd14c81112ba0be2f50ba24211e66c71811f87a877d6fece77dad6160d671784": [
+          "read/issue.txt"
+        ],
+        "d60b358ddf2068dd6c55e30286e322b01e72f5aca3a76375f08938028ca99b0867de0a90c1beade00ceeb8488cf82b5b74f9f5437a8ca81962a88714db503c86": [
+          "detail/reissued-photo.txt"
+        ],
+        "89ba51d61055dd7610844b169547b05f9749ec39a87a7f436e30bdbbb7b387421c371db87dde3549741965c05306b98daf51ce6f3f7d1424d0df0fb5d6669a15": [
+          "restricted/interview.txt"
+        ]
+      },
+      "message": "馆藏扫描及校订"
+    }
+  }
+}

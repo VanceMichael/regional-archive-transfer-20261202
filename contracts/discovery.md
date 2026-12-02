@@ -1,0 +1,4 @@
+# 对外目录
+Memento 的实现范围是 [RFC 7089](https://www.rfc-editor.org/rfc/rfc7089) 的独立 TimeGate、302 协商与 `application/link-format` TimeMap。TimeGate 查当时合法公开且摘要完整的版本，挑与请求时点最接近的已发布版本，时间间距相同选较早。原 URI 的历史编号按请求时刻归属。Redirect 提供 `Vary: Accept-Datetime`，Memento 直连返回该版本的 `Memento-Datetime` 及原 URI 链接。对撤出的范围，Memento 与 TimeMap 都按当前发布限制过滤。之前已发的研究领取凭据按其领取范围及保持条件独立查询，不使用公共入口返回。无合格候选时不跳到另一个刊物的当前页面。
+采收端范围是 [OAI-PMH 2.0](https://www.openarchives.org/OAI/openarchivesprotocol.html) 的 `Identify`、`ListMetadataFormats`、`ListSets`、`GetRecord`、`ListIdentifiers`、`ListRecords`。地方合作用 `oai_dc`、UTC 秒级 datestamp、`persistent` 删除记录。from/until 双端包含，set 只能是当前编目区域。采收方在连续页使用 resumptionToken，不能附初始参数。分页轮次要保留轮次开始时的记录身份和边界。当权限在轮次中收紧，旧页已经发出的事实不追改，尚未发送的书目不能带刚受限的摘要。被撤下的公开书目在下一轮增量仍有删除记录，整组延迟发布时直到到期且已核实后才进入下一轮。遇到变动使一轮无法继续时，采收方收到规范允许的失效答复便会重新采收。继续同一轮时，分段返回的记录身份及次序与轮次初始约定相符。无论是否重开，下一次增量均能看见本轮期间产生的更正和撤下。
+`examples/descriptions.json` 只含刊物描述事实，保管、研究和目录的可用范围仍应分别核验。OAI 标识稳定，公共文献 URI 可能在切换期间发生变化。

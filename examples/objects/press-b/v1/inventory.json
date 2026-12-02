@@ -1,0 +1,21 @@
+{
+  "id": "urn:archive:press-b",
+  "type": "https://ocfl.io/1.1/spec/#inventory",
+  "digestAlgorithm": "sha512",
+  "head": "v1",
+  "manifest": {
+    "0cc4c6a078cf602fa3a9435403e38b9fc513a388c3bd0fd289fa83419621164e02ccf6e3fe2a49c9fdf0d6840e26dc88ef8176b0a2ed49d025ab130c8e28577f": [
+      "v1/content/issue.txt"
+    ]
+  },
+  "versions": {
+    "v1": {
+      "created": "2026-12-01T08:00:00Z",
+      "state": {
+        "0cc4c6a078cf602fa3a9435403e38b9fc513a388c3bd0fd289fa83419621164e02ccf6e3fe2a49c9fdf0d6840e26dc88ef8176b0a2ed49d025ab130c8e28577f": [
+          "read/issue.txt"
+        ]
+      }
+    }
+  }
+}

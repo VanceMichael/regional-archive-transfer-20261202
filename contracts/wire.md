@@ -1,0 +1,3 @@
+# 交接与查阅联调
+默认 HTTP 9101。初始档案来源可查 `GET /source/press-a/inventory.json` 及相对版次目录内的真实文件，使用 `If-Match` 可限定已查到的 ETag，`/source/press-a/v1/content/photo.txt` 即是该对象的一个物理位置。`PUT /handoffs/{ref}` 调用联合馆合成接件台，提交 `object`、`inventoryDigest` 及 `parts`。每 part 包含 `version` 和 `logical`。已知键重送异载荷 409。`GET /handoffs/{ref}` 查询对端确认的范围。初始受理不承诺任何部分已接手。联调用馆员可向 `POST /lab/handoff-answer/{ref}` 提交 `accepted` 数组，成员必须来自同次请求的 parts。
+默认 HTTP 9102。 `POST /seat-holds/{ref}` 的 JSON 带 `room`、`researcher`、`slot`，产生一个席位占用。`GET /seat-holds/{ref}` 查已办理席位。`POST /seat-holds/{ref}/claim` 记录实际领取，给 `items`（逻辑键数组）和该馆签到的 `researcher`，生成此席位下可核验的领取凭据。相同范围重复递交返回相同凭据，另一次不同领取不能覆写既有凭据。两台用 `X-Lab-Drop: 1` 模拟已记录但丢回包。联调只对实际操作留痕，归属和权利由跨馆办理服务核对。

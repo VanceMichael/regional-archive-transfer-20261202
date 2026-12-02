@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "engines": {"node": "^22.18.0"},
+  "scripts": {
+    "lab": "node lab/index.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}

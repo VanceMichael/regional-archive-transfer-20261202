@@ -1,0 +1,5 @@
+[
+  {"room":"OLD-R18","site":"old","slot":"SR-41","from":"2026-11-29T08:30:00Z","to":"2026-11-29T10:30:00Z","capacity":1},
+  {"room":"NEW-R09","site":"joint","slot":"SR-43","from":"2026-11-29T09:00:00Z","to":"2026-11-29T11:00:00Z","capacity":1},
+  {"room":"NEW-R09","site":"joint","slot":"SR-44","from":"2026-11-29T11:00:00Z","to":"2026-11-29T13:00:00Z","capacity":1}
+]
