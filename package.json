@@ -4,6 +4,8 @@
   "engines": {"node": "^22.18.0"},
   "scripts": {
     "lab": "node lab/index.ts",
+    "start": "node src/main.ts",
+    "scenario": "node scripts/scenario.ts",
     "test": "node --test test/*.test.ts"
   }
 }
